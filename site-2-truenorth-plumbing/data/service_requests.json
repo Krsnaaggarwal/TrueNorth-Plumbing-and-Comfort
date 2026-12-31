@@ -1,0 +1,38 @@
+[
+    {
+        "ref_id": "TN-2027-9041",
+        "submitted_at": "2027-01-01 07:48:19",
+        "full_name": "Kevin Wong",
+        "phone": "70xxxxx",
+        "email": "kevin.wong@example.ca",
+        "city": "Burnaby, BC",
+        "service": "Emergency Leak / Burst Pipe",
+        "urgency": "Emergency (Need help ASAP)",
+        "details": "Active drip from copper elbow behind basement laundry tub. Main valve is shut off.",
+        "status": "New"
+    },
+    {
+        "ref_id": "TN-2027-9018",
+        "submitted_at": "2026-12-31 14:22:05",
+        "full_name": "Amanda Fraser",
+        "phone": "70xxxxx",
+        "email": "a.fraser@example.ca",
+        "city": "Surrey, BC",
+        "service": "No Hot Water / Water Heater",
+        "urgency": "Same-Day Service",
+        "details": "Gas hot water tank pilot light won't stay lit; unit is 11 years old\u2014would like repair vs. tankless replacement quote.",
+        "status": "Dispatched"
+    },
+    {
+        "ref_id": "TN-2027-8984",
+        "submitted_at": "2026-12-29 10:15:33",
+        "full_name": "Liam O'Connor",
+        "phone": "70xxxxx",
+        "email": "liam.oconnor@example.ca",
+        "city": "North Vancouver, BC",
+        "service": "Faucet / Toilet / Fixture Install",
+        "urgency": "Within This Week",
+        "details": "Replacing two bathroom faucets and upgrading old gate shut-off valves to quarter-turn ball valves.",
+        "status": "Quote Sent"
+    }
+]
